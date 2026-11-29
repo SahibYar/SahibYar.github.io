@@ -1,0 +1,142 @@
+---
+layout: page
+title: Services | Sahib Yar
+---
+
+<section class="services">
+  <div class="container">
+
+    <header class="services-hero">
+      <h1>Make your backend faster, and prove it with numbers</h1>
+      <p class="lead">I'm a senior backend engineer with 10+ years in trading, payments, and data-privacy systems, working in Go, C++, and Java. I find where your service loses time and memory, fix it, and leave benchmarks and tests in place so the gains don't regress.</p>
+      <p>
+        <a class="btn btn-primary btn-lg" href="mailto:{{ site.email }}?subject=Project%20enquiry">Email me about your project</a>
+        <a class="btn btn-default btn-lg" href="https://sahibyar.github.io/vitae/">See my resume</a>
+      </p>
+      <p class="services-meta">Based in Pakistan (UTC+5) &bull; Remote &bull; Good overlap with Europe, the Gulf, and Asia</p>
+    </header>
+
+    <div class="services-proof">
+      <div class="proof"><strong>40%+</strong><span>higher throughput on an execution platform serving 350K+ daily users</span></div>
+      <div class="proof"><strong>70%</strong><span>lower critical-path latency on a 10M-events/hour reporting service</span></div>
+      <div class="proof"><strong>10&times;</strong><span>higher database-write throughput after replacing Kafka with a file-backed queue</span></div>
+      <div class="proof"><strong>10 min &rarr; 5 s</strong><span>report generation across 10 on-premise servers</span></div>
+    </div>
+
+    <h2>What I can do for you</h2>
+    <div class="services-grid">
+
+      <article class="offer">
+        <h3>Performance audit</h3>
+        <p class="offer-for">For a service that's slow, costly to run, or falls over under load.</p>
+        <ul>
+          <li>CPU, memory, and GC profiling (pprof, async-profiler, perf, Valgrind)</li>
+          <li>Load tests and benchmarks that set a measured baseline</li>
+          <li>Review of database queries, indexing, and connection pools</li>
+          <li>A written report ranking each bottleneck by impact and effort</li>
+        </ul>
+        <p class="offer-out"><strong>You get:</strong> a fixed-scope audit report, a findings walkthrough call, and the benchmark scripts.</p>
+      </article>
+
+      <article class="offer">
+        <h3>Performance fix sprint</h3>
+        <p class="offer-for">For when you know what's slow and want it fixed properly.</p>
+        <ul>
+          <li>Hot-path fixes: allocations, lock contention, concurrency, batching</li>
+          <li>PostgreSQL batch-write, indexing, and pooling tuning</li>
+          <li>Before-and-after benchmarks for every change</li>
+          <li>Regression tests in CI to keep the gains</li>
+        </ul>
+        <p class="offer-out"><strong>You get:</strong> merged pull requests, measured results, and tests that guard them.</p>
+      </article>
+
+      <article class="offer">
+        <h3>Trading &amp; FIX backends</h3>
+        <p class="offer-for">For brokers, exchanges, and fintechs building execution or market-data systems.</p>
+        <ul>
+          <li>Order-lifecycle services (up to 500K orders/hour in production)</li>
+          <li>FIX connectivity to liquidity providers and brokers</li>
+          <li>Price and execution distribution over Redis Streams and WebSockets (sub-20 ms p99)</li>
+          <li>Kafka, NATS, and gRPC event pipelines</li>
+        </ul>
+        <p class="offer-out"><strong>You get:</strong> production-ready Go services with monitoring (Prometheus, OpenTelemetry).</p>
+      </article>
+
+      <article class="offer">
+        <h3>Payments &amp; HSM integration</h3>
+        <p class="offer-for">For banks, switches, and payment companies.</p>
+        <ul>
+          <li>ISO 8583 integrations with ATMs, switches, and core banking</li>
+          <li>Thales HSM key management: DUKPT, PIN translation, EMV, 3DES/AES</li>
+          <li>Issuer and acquirer simulators and stress-test harnesses</li>
+          <li>Certification support (EMV, Mastercard issuing, PA-DSS)</li>
+        </ul>
+        <p class="offer-out"><strong>You get:</strong> working integrations and the test tooling to certify them.</p>
+      </article>
+
+      <article class="offer">
+        <h3>High-volume data pipelines</h3>
+        <p class="offer-for">For teams ingesting terabytes or millions of events and struggling to keep up.</p>
+        <ul>
+          <li>Ingestion decoupled from storage for steady throughput</li>
+          <li>Document processing in Java (PDFBox, POI, Tika) at 5 TB/day</li>
+          <li>Polling replaced with streaming (WebSockets, Redis Streams)</li>
+          <li>Memory-efficient counting with HyperLogLog</li>
+        </ul>
+        <p class="offer-out"><strong>You get:</strong> a pipeline that keeps pace with your data, with metrics to prove it.</p>
+      </article>
+
+      <article class="offer">
+        <h3>Contract senior engineer or tech lead</h3>
+        <p class="offer-for">For teams that need senior backend capacity for a few months.</p>
+        <ul>
+          <li>Design reviews, coding standards, and mentoring (led teams of up to 5)</li>
+          <li>Test strategy: unit and integration suites, 85%+ coverage</li>
+          <li>Secrets management across AWS, Vault, KMS, and Kubernetes</li>
+          <li>Kubernetes, Docker, and AWS delivery with GitOps</li>
+        </ul>
+        <p class="offer-out"><strong>You get:</strong> a senior engineer working inside your team, your tools, and your process.</p>
+      </article>
+
+    </div>
+
+    <h2>Ways to work together</h2>
+    <div class="services-grid engagements">
+      <article class="offer">
+        <h3>Fixed-scope audit</h3>
+        <p>Typically 1 to 2 weeks. Agreed scope and fixed price, so you know the cost up front.</p>
+      </article>
+      <article class="offer">
+        <h3>Project</h3>
+        <p>A defined deliverable, such as a fix sprint, an integration, or a new service, with milestones and a fixed or capped price.</p>
+      </article>
+      <article class="offer">
+        <h3>Ongoing contract</h3>
+        <p>Part-time or full-time on an hourly or monthly basis, for longer work or team augmentation.</p>
+      </article>
+    </div>
+
+    <h2>How it works</h2>
+    <ol class="services-steps">
+      <li><strong>Free intro call (30 min).</strong> You describe the system and the problem; I tell you honestly whether I can help.</li>
+      <li><strong>Proposal.</strong> Scope, deliverables, timeline, and price in writing.</li>
+      <li><strong>Measure first.</strong> Every engagement starts with a baseline, so results are numbers, not opinions.</li>
+      <li><strong>Deliver and hand over.</strong> Code, benchmarks, and documentation that your team owns.</li>
+    </ol>
+
+    <div class="services-cta">
+      <h2>Have a slow service or a backend project?</h2>
+      <p>Tell me what you're building and where it hurts. I usually reply within one business day.</p>
+      <p>
+        <a class="btn btn-primary btn-lg" href="mailto:{{ site.email }}?subject=Project%20enquiry">{{ site.email }}</a>
+      </p>
+      <p>
+        Also available on
+        <a href="https://www.upwork.com/freelancers/~019cd7118fb1ad1c71">Upwork</a>,
+        <a href="https://www.freelancer.co.za/u/sahibyar">Freelancer</a>, and
+        <a href="https://www.linkedin.com/in/{{ site.linkedin }}">LinkedIn</a>.
+      </p>
+    </div>
+
+  </div>
+</section>

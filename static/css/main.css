@@ -215,3 +215,39 @@ a.icon-github:hover     {color:#040204;}
 a.icon-skype:hover      {color:#12A5F4;}
 a.icon-linkedin:hover   {color:#04669A;}
 a.icon-dialer:hover     {color:#25A011;}
+
+/* Services page
+-------------------------------------------------- */
+.services .container { max-width: 1100px; padding: 0 16px; }
+.services h1 { font-size: 34px; line-height: 1.25; font-weight: 600; color: #111; margin-top: 10px; }
+.services h2 { font-size: 26px; font-weight: 600; color: #1F4E79; margin: 48px 0 20px; }
+.services h3 { font-size: 20px; font-weight: 600; color: #1F4E79; margin: 0 0 8px; }
+.services p, .services li { font-size: 17px; line-height: 1.6; color: #222; }
+.services .lead { max-width: 760px; margin: 16px auto 24px; font-size: 19px; }
+.services .btn { margin: 4px; white-space: normal; }
+.services .btn-primary { background-color: #1F4E79; border-color: #1F4E79; color: #fff; }
+.services .btn-primary:hover, .services .btn-primary:focus { background-color: #163a5a; border-color: #163a5a; color: #fff; }
+.services-meta { color: #444 !important; font-size: 15px !important; }
+
+.services-proof { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px; margin: 36px 0 8px; }
+.services-proof .proof { background: #f3f6f9; border-radius: 8px; padding: 18px 14px; }
+.services-proof strong { display: block; font-size: 28px; color: #1F4E79; margin-bottom: 4px; }
+.services-proof span { font-size: 15px; line-height: 1.45; color: #333; }
+
+.services-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; text-align: left; }
+.services-grid .offer { border: 1px solid #dde3ea; border-radius: 8px; padding: 22px; background: #fff; }
+.services-grid .offer ul { padding-left: 20px; margin: 10px 0 12px; }
+.services-grid .offer li { font-size: 16px; margin-bottom: 4px; }
+.services .offer-for { color: #444; font-style: italic; }
+.services .offer-out { border-top: 1px solid #e6ebf0; padding-top: 10px; margin-bottom: 0; font-size: 16px; }
+
+.services-steps { max-width: 760px; margin: 0 auto; text-align: left; padding-left: 22px; }
+.services-steps li { margin-bottom: 10px; }
+
+.services-cta { margin: 56px 0 24px; padding: 32px 20px; background: #f3f6f9; border-radius: 8px; }
+.services-cta h2 { margin-top: 0; }
+
+@media (max-width: 600px) {
+  .services h1 { font-size: 27px; }
+  .services-grid { grid-template-columns: 1fr; }
+}
