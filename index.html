@@ -2,13 +2,20 @@
 layout: home
 ---
 
-<section id="about">
+<section id="about" class="intro">
 	<div class="container">
-	  <div class="avatar">
-		<img class="img-circle me" src="{{ site.baseurl }}static/img/{{ site.avatar }}" alt="Responsive image">
-	  </div>
-	  <h4><strong>{{ site.author }}</strong> is a Senior Software Engineer specialising in performance and distributed systems (Go, C++, Java), with 10+ years in trading, payments, and data-privacy backends.</h4>
-	  <h4>Available for contract work: performance audits, fix sprints, trading and payments backends. <a href="{{ site.baseurl }}services.html">See services</a> or hire me via <a href="https://www.upwork.com/freelancers/~019cd7118fb1ad1c71">Upwork</a> or <a href="https://www.freelancer.co.za/u/sahibyar">Freelancer</a>.</h4>
-		{% include social.html %}
+		<img class="img-circle me intro-avatar" src="{{ site.baseurl }}static/img/{{ site.avatar }}" alt="Photo of {{ site.author }}">
+		<div class="intro-text">
+			<h1>{{ site.author }}</h1>
+			<p class="intro-role">Senior Software Engineer &middot; Performance &amp; Distributed Systems &middot; Go, C++, Java</p>
+			<p>10+ years building trading, payments, and data-privacy backends. I make high-throughput services faster in production and prove every fix with benchmarks.</p>
+			<p>Available for contract work: performance audits, fix sprints, and trading or payments backends.</p>
+			<p class="intro-actions">
+				<a class="btn btn-primary" href="{{ site.baseurl }}services.html">See services</a>
+				<a class="btn btn-default" href="https://sahibyar.github.io/vitae/">View resume</a>
+			</p>
+			<p class="intro-hire">Also on <a href="https://www.upwork.com/freelancers/~019cd7118fb1ad1c71">Upwork</a> and <a href="https://www.freelancer.co.za/u/sahibyar">Freelancer</a>.</p>
+			{% include social.html %}
+		</div>
 	</div>
 </section>
