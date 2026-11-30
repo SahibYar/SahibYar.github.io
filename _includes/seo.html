@@ -1,6 +1,7 @@
 {% if page.seo_title %}{% assign seo_title = page.seo_title %}{% elsif page.title %}{% assign seo_title = page.title | append: " | Sahib Yar" %}{% else %}{% assign seo_title = site.title %}{% endif %}
 {% assign seo_description = page.description | default: site.description %}
-{% assign seo_url = page.url | replace: "index.html", "" | prepend: site.url %}
+{% assign seo_path = page.url | replace: "index.html", "" %}{% assign seo_last = seo_path | slice: -1, 1 %}{% unless seo_last == "/" or seo_path contains ".html" or seo_path contains ".xml" %}{% assign seo_path = seo_path | append: ".html" %}{% endunless %}
+{% assign seo_url = seo_path | prepend: site.url %}
 <title>{{ seo_title }}</title>
     <meta name="description" content="{{ seo_description | strip_html | strip_newlines | escape }}">
     <meta name="author" content="{{ site.author }}">
