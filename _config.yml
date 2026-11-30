@@ -11,11 +11,11 @@ safe: true
 
 
 # edit here to achieve your personal greatness
-url: http://sahibyar.github.io/
+url: https://sahibyar.github.io
 baseurl: /
 title: Sahib Yar
 author: Sahib Yar
-description: Personal blog and resume
+description: Sahib Yar, Senior Software Engineer (Go, C++, Java) specialising in performance engineering, distributed systems, payments and trading backends. CV, services and blog.
 avatar: profile.jpg
 email: sahibyaar@hotmail.com
 github: sahibyar # username

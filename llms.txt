@@ -1,0 +1,28 @@
+# Sahib Yar
+
+> Senior Software Engineer with 10+ years building trading, payments, and data-privacy backends in Go, C++, and Java. Specialises in performance engineering (profiling, benchmarking, load testing) and distributed systems. Based in Multan, Pakistan (UTC+5); available for remote and contract work.
+
+Key facts:
+
+- Role: Senior Software Engineer, performance and distributed systems. Languages: Go, Modern C++ (11/14/17), Java (17, 21).
+- Domains: trading systems (FX/CFD execution, order lifecycle, FIX connectivity), payments (ISO 8583, Thales HSM, EMV, double-entry wallet ledgers, card settlement and reversals, money movement), and data privacy (document processing at 5 TB/day).
+- Results: 40%+ higher throughput on an execution platform serving 350K+ daily users; up to 70% lower critical-path latency; 10x higher database-write throughput; report generation cut from 10 minutes to 5 seconds.
+- Experience: Centroid Solutions (Senior Software Engineer, 2024-2026), Securiti.ai (Lead Software Engineer, 2021-2024), Afiniti (Senior Software Engineer, 2019-2021), Avanza Solutions (Implementation Engineer, 2016-2019).
+- Education: B.S. Computer Science, Air University, Multan (2016).
+- Contact: sahibyaar@hotmail.com, https://www.linkedin.com/in/sahibyar, https://github.com/sahibyar
+
+## CV
+
+- [CV (web page)](https://sahibyar.github.io/vitae/): full resume with experience, skills, open-source work, and education
+- [CV (Markdown, plain text)](https://sahibyar.github.io/vitae/cv.md): the same resume as clean Markdown for tools and AI assistants
+- [CV (PDF download)](https://www.dropbox.com/scl/fi/o49y7qp6hpbagftrkxhaz/Sahib_Yar.pdf?rlkey=2nvgdt36m80jxq8iv0av6j3v5&st=ngcdcchc&dl=1)
+
+## Services
+
+- [Services](https://sahibyar.github.io/services.html): performance audits, performance fix sprints, trading and FIX backends, payments and HSM integration, high-volume data pipelines, contract senior engineer or tech lead
+
+## Optional
+
+- [Homepage](https://sahibyar.github.io/)
+- [Projects and reading list](https://sahibyar.github.io/projects.html)
+- [Blog](https://sahibyar.github.io/blog.html)
