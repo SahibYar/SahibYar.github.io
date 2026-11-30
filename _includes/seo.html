@@ -5,6 +5,7 @@
 <title>{{ seo_title }}</title>
     <meta name="description" content="{{ seo_description | strip_html | strip_newlines | escape }}">
     <meta name="author" content="{{ site.author }}">
+    {% if site.google_site_verification %}<meta name="google-site-verification" content="{{ site.google_site_verification }}">{% endif %}
     <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
     <link rel="canonical" href="{{ seo_url }}">
     <link rel="shortcut icon" type="image/png" href="{{ site.baseurl }}static/img/{{ site.avatar }}">
