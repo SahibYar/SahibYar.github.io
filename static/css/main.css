@@ -276,6 +276,6 @@ a.icon-dialer:hover     {color:#25A011;}
 }
 
 /* WhatsApp button (darker green keeps white text readable) */
-.btn-whatsapp { background-color: #128C4A; border-color: #128C4A; color: #fff; }
-.btn-whatsapp:hover, .btn-whatsapp:focus { background-color: #0d6b38; border-color: #0d6b38; color: #fff; }
+.container a.btn-whatsapp, .container a.btn-whatsapp:link, .container a.btn-whatsapp:visited { background-color: #128C4A; border-color: #128C4A; color: #fff; text-decoration: none; }
+.container a.btn-whatsapp:hover, .container a.btn-whatsapp:focus, .container a.btn-whatsapp:active { background-color: #0d6b38; border-color: #0d6b38; color: #fff; text-decoration: none; }
 .btn-whatsapp .fa { margin-right: 4px; }
