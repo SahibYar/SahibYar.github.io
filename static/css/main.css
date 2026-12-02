@@ -274,3 +274,8 @@ a.icon-dialer:hover     {color:#25A011;}
   .intro .intro-avatar { width: 110px; height: 110px; }
   .intro-text h1 { font-size: 30px; }
 }
+
+/* WhatsApp button (darker green keeps white text readable) */
+.btn-whatsapp { background-color: #128C4A; border-color: #128C4A; color: #fff; }
+.btn-whatsapp:hover, .btn-whatsapp:focus { background-color: #0d6b38; border-color: #0d6b38; color: #fff; }
+.btn-whatsapp .fa { margin-right: 4px; }
